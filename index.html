@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+<title>Starbucks</title>
+
+</head>
+
+<body>
+    <div class="circulo"></div>
+
+    <img src="IMG/logo.png" alt="imagem-logo-starbucks">
+
+    <div class="conteudo">
+        <div class="caixa-texto">
+            <h1>It's not just coffee, it's <span>Starbucks</span> </h1>
+            <p>Esse é o meu primeiro passo rumo a ser programador aprecie!!! a proposito... aqui quem fala é o Daniel
+                heheh.
+            </p>
+            <style>
+                .whatsapp-button {
+                    background-color: #25D366; /* Cor do WhatsApp */
+                    color: white; /* Cor do texto */
+                    padding: 15px 30px; /* Espaçamento interno */
+                    border: none; /* Sem borda */
+                    border-radius: 60px; /* Bordas arredondadas */
+                    cursor: pointer; /* Muda o cursor ao passar por cima */
+                    font-size: 16px; /* Tamanho da fonte */
+                    text-decoration: none; /* Remove sublinhado do link */
+                    display: inline-block; /* Faz o link se comportar como um botão */
+                }
+                .whatsapp-button:hover {
+                    background-color: #128C7E; /* Cor quando o mouse passa por cima */
+        }
+        </style>
+            <p>Entre em contato conosco pelo WhatsApp:</p>
+    
+    <!-- Botão do WhatsApp -->
+    <a href="https://wa.me/5598981552128" target="_blank" class="whatsapp-button">
+        Whatsapp do programador
+    </a>
+        </div>
+
+        <div class=" caixa-imagem">                         
+            <img src="IMG/img1.png" class="copão1">
+        </div>
+
+    </div>
+
+    <div class="menu">
+        <img 
+            src="img/thumb1.png"
+            class="botao-menu"
+            onclick="trocaImagem('IMG/img1.png'); trocaFundo('#017143')"
+        >
+
+        <img 
+           src="img/thumb2.png" 
+           class="botao-menu"
+           onclick="trocaImagem('IMG/img2.png'); trocaFundo('#eb7495')"
+        >
+
+        <img 
+           src="img/thumb3.png" 
+           class="botao-menu"  
+           onclick="trocaImagem('IMG/img3.png'); trocaFundo('#d752b1')" 
+        >
+        
+    </div>
+
+</body>
+<script src="scripts.js">
+     
+</script>
+
+</html>
